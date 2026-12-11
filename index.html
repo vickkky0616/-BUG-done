@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="人生 BUG 修復站 LIFE.EXE：選擇你今天的生活小故障，進行趣味診斷、領取行動補丁，並完成每日微任務。">
+  <meta name="keywords" content="人生 BUG 修復站, LIFE.EXE, HTML5, 互動網頁, 趣味診斷, 前端設計">
+  <meta name="author" content="LIFE.EXE 期中專題小組">
+  <meta name="theme-color" content="#f7f6ef">
+  <title>人生 BUG 修復站｜LIFE.EXE</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- 無障礙：鍵盤使用者可略過重複導覽 -->
+  <a href="#main" class="skip-link">跳到主要內容</a>
+
+  <!-- 第一區：網站頁首與主選單 -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="人生 BUG 修復站，返回首頁">
+        <span class="brand-icon" aria-hidden="true">⌘</span>
+        <span class="brand-text"><strong>人生 BUG 修復站</strong><small>LIFE.EXE / v1.0</small></span>
+      </a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="開啟導覽選單" aria-controls="mainNav" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="主要導覽">
+        <a href="#diagnose">診斷中心</a>
+        <a href="#library">BUG 圖鑑</a>
+        <a href="#missions">今日補丁</a>
+        <a href="#about">關於我們</a>
+        <a class="nav-cta" href="#diagnose">立即除錯 ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 第二區：主視覺 Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badges"><span class="pill dark">SYSTEM ONLINE ●</span><span class="pill">歡迎進入人生維修模式</span></div>
+          <h1 id="heroTitle">人生偶爾<br>當機，<br><span class="highlight">也沒關係。</span></h1>
+          <p class="subtitle">拖延、選擇困難、週一沒電……你的日常是不是也常常跳出錯誤訊息？歡迎來到 <strong>LIFE.EXE</strong>，一起用幽默拆解生活 BUG，領取一份做得到的小補丁。</p>
+          <div class="hero-actions">
+            <a class="btn primary arrow" href="#diagnose">開始我的 BUG 診斷</a>
+            <a class="btn arrow" href="#library">先逛逛 BUG 圖鑑</a>
+          </div>
+          <p class="hero-note">免登入・免下載・所有資料留在自己的瀏覽器</p>
+        </div>
+        <div class="hero-art">
+          <span class="floating-tag one">ERROR 404: MOTIVATION</span>
+          <figure class="desktop-window">
+            <div class="window-top"><div class="dots"><i></i><i></i><i></i></div><span class="top-title">LIFE.EXE — 層層 BUG 主視覺</span><span>□ ×</span></div>
+            <div class="window-body image-body">
+              <img class="hero-visual" src="./assets/hero-visual.png" alt="層層堆疊的復古桌面主視覺：中央是『人生 BUG 修復站 LIFE.EXE』，周圍包圍拖延症、週一沒電、社交能量低與夜貓迴圈等錯誤視窗，形成有趣的層層 BUG 桌面系統。">
+            </div>
+          </figure>
+          <span class="floating-tag two">SYSTEM REBOOT READY ✓</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="system-strip" aria-label="網站狀態資訊">
+      <div class="container strip-inner"><span>✳ 不是你壞掉，是今天有點卡</span><span>06 種常見生活 BUG</span><span>100% 趣味模擬診斷</span><span>PATCH YOUR DAY ↗</span></div>
+    </div>
+
+    <!-- 第三區：互動診斷中心；使用 form、fieldset、input、meter、progress -->
+    <section class="section diagnose-section" id="diagnose" aria-labelledby="diagnoseTitle">
+      <div class="container">
+        <div class="section-intro">
+          <div><span class="eyebrow">STEP 01 / DEBUG CENTER</span><h2 id="diagnoseTitle">今天，<span class="accent-underline">卡在哪裡？</span></h2></div>
+          <p>選一個最有共鳴的生活狀況，再調整「當機程度」。系統會產生一份充滿幽默、但也實際可做的小行動建議。</p>
+        </div>
+        <div class="diagnosis-layout">
+          <form class="panel" id="diagnosisForm">
+            <div class="panel-heading"><span>✳ SELECT_A_BUG.exe</span><span>01 / 02</span></div>
+            <div class="panel-content">
+              <fieldset class="bug-options">
+                <legend class="form-legend">請選擇你的 BUG 類型</legend>
+                <p class="form-help">沒有標準答案，今天覺得哪個最像你就選它。</p>
+                <div class="option-grid">
+                  <label class="option"><input type="radio" name="bug" value="procrastination" checked><span class="option-inner"><span class="option-emoji" aria-hidden="true">⏰</span><span><strong>拖延症發作</strong><small>截止前才突然有超能力</small></span></span></label>
+                  <label class="option"><input type="radio" name="bug" value="indecision"><span class="option-inner"><span class="option-emoji" aria-hidden="true">🍱</span><span><strong>選擇困難</strong><small>午餐選到變晚餐</small></span></span></label>
+                  <label class="option"><input type="radio" name="bug" value="monday"><span class="option-inner"><span class="option-emoji" aria-hidden="true">🔋</span><span><strong>週一沒電</strong><small>開機需要三杯咖啡</small></span></span></label>
+                  <label class="option"><input type="radio" name="bug" value="nightowl"><span class="option-inner"><span class="option-emoji" aria-hidden="true">🌙</span><span><strong>夜貓迴圈</strong><small>晚上精神，白天讀取中</small></span></span></label>
+                  <label class="option"><input type="radio" name="bug" value="social"><span class="option-inner"><span class="option-emoji" aria-hidden="true">🪫</span><span><strong>社交電量低</strong><small>聚會五分鐘，充電五小時</small></span></span></label>
+                  <label class="option"><input type="radio" name="bug" value="overthinking"><span class="option-inner"><span class="option-emoji" aria-hidden="true">🧠</span><span><strong>腦內分頁爆炸</strong><small>同時開著 87 個想法</small></span></span></label>
+                </div>
+              </fieldset>
+              <div class="scan-row"><label class="range-label" for="severity">當機程度</label><output class="range-value" id="severityOutput" for="severity">3 / 5｜有點卡</output></div>
+              <input type="range" id="severity" name="severity" min="1" max="5" step="1" value="3">
+              <div class="range-labels"><span>1｜輕微延遲</span><span>5｜系統冒煙</span></div>
+              <div class="severity-meter"><label for="severityMeter">當機程度計量：</label><meter id="severityMeter" min="1" max="5" low="2" high="4" optimum="1" value="3">3 / 5</meter></div>
+              <div class="action-row"><button type="submit" class="btn primary arrow" id="scanButton">啟動趣味診斷</button><button type="reset" class="btn" id="resetButton">重選 BUG ↺</button></div>
+            </div>
+          </form>
+
+          <aside class="diagnosis-side" aria-label="診斷系統資訊">
+            <div class="terminal">
+              <div class="panel-heading"><span>⌁ SYSTEM_CONSOLE</span><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div></div>
+              <div class="terminal-body" id="consoleBody" aria-live="polite" aria-atomic="true">
+                <p><span class="prompt">user@life:</span>~$ ./diagnose</p>
+                <p class="muted">系統已啟動，等待你選擇 BUG。</p>
+                <p>&gt; 狀態：<span class="success">準備就緒 ✓</span></p>
+                <p>&gt; 小提醒：這是一個趣味互動，不是醫療或心理診斷。</p>
+              </div>
+            </div>
+            <div class="mini-stat"><p class="tiny-label">PATCH INSTALLATIONS</p><strong id="installedCount">00</strong><p>你已收藏的「已安裝補丁」種類</p><small>資料只保存在這個瀏覽器，不會上傳伺服器。</small></div>
+          </aside>
+        </div>
+
+        <!-- JS 完成掃描後才會顯示此結果，並寫入自訂內容 -->
+        <article class="result-card" id="resultCard" tabindex="-1" aria-labelledby="resultTitle" aria-live="polite" hidden>
+          <div class="result-top"><span class="pill dark" id="resultCode">BUG_001</span><span class="pill" id="resultLevel">PATCH READY ✓</span></div>
+          <h3 id="resultTitle">你的修復補丁已準備好</h3>
+          <p class="result-description" id="resultDescription"></p>
+          <div class="patch-box"><h4 id="patchName">修復程序</h4><ol id="patchSteps"></ol></div>
+          <div class="patch-actions"><button type="button" class="btn primary" id="installButton">✓ 我已完成這份小補丁</button><button type="button" class="btn" id="copyButton">複製我的修復卡 ↗</button></div>
+          <div class="copy-manual" id="copyManual" hidden><label for="copyManualText"><strong>瀏覽器沒有開放自動複製，請從下方手動複製：</strong></label><textarea id="copyManualText" rows="8" readonly aria-label="可手動複製的修復卡文字"></textarea><button type="button" class="btn small" id="closeCopyManual">收起文字</button></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 第四區：BUG 圖鑑，使用卡片、分類按鈕與文字搜尋 -->
+    <section class="section library-section" id="library" aria-labelledby="libraryTitle">
+      <div class="container">
+        <div class="section-intro"><div><span class="eyebrow">ERROR DATABASE / 006 FILES</span><h2 id="libraryTitle">歡迎來到 <span class="accent-underline">BUG 圖鑑</span></h2></div><p>你的生活不是只有你會當機。看看這些熟悉的錯誤訊息，找到最需要更新的那一個版本。</p></div>
+        <div class="library-controls">
+          <div class="filters" role="group" aria-label="BUG 類型篩選">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">全部 BUG</button>
+            <button type="button" class="filter-btn" data-filter="daily" aria-pressed="false">日常運作</button>
+            <button type="button" class="filter-btn" data-filter="energy" aria-pressed="false">能量不足</button>
+            <button type="button" class="filter-btn" data-filter="mind" aria-pressed="false">腦內運算</button>
+          </div>
+          <div class="search-wrap"><label for="bugSearch">⌕ 搜尋</label><input type="search" id="bugSearch" placeholder="例如：拖延、週一" autocomplete="off"></div>
+        </div>
+        <div class="bug-grid" id="bugGrid">
+          <!-- 六張文章卡片由 JavaScript 讀取本地常數產生 -->
+        </div>
+        <p class="empty-state" id="emptyState" role="status">找不到相符的 BUG！也許這是尚未收錄的新版本 ✨</p>
+      </div>
+    </section>
+
+    <!-- 第五區：每日小任務；用 progress 表示完成度，localStorage 保存當日勾選 -->
+    <section class="section mission-section" id="missions" aria-labelledby="missionsTitle">
+      <div class="container mission-layout">
+        <div class="mission-copy"><span class="eyebrow">STEP 02 / DAILY PATCH</span><h2 id="missionsTitle">人生不必<br>一次修好，<br><span class="accent-underline">先更新 1%。</span></h2><p>今天先做三件小事。完成一件就打一個勾，生活進度條會跟著前進。明天又是全新的版本。</p><div class="mission-sticker">✦ 小小進步，也是有效更新</div></div>
+        <div class="task-card">
+          <div class="panel-heading"><span>✳ TODAY_PATCH_CHECKLIST.txt</span><span id="todayDate">TODAY</span></div>
+          <ul class="tasks">
+            <li class="task"><input id="task1" type="checkbox" data-task="0"><label for="task1"><strong>喝一杯水，幫身體重新整理</strong><small>讓自己從當下開始，好好照顧基本需求。</small></label></li>
+            <li class="task"><input id="task2" type="checkbox" data-task="1"><label for="task2"><strong>完成一個 5 分鐘的小任務</strong><small>先開始，不要求一口氣做完。</small></label></li>
+            <li class="task"><input id="task3" type="checkbox" data-task="2"><label for="task3"><strong>給自己一段不被打擾的休息</strong><small>即使只有短短幾分鐘，也是一種更新。</small></label></li>
+          </ul>
+          <div class="task-progress"><div class="task-progress-head"><label for="taskProgress">今日更新進度</label><output id="taskPercent" for="task1 task2 task3">0 / 3 已完成</output></div><progress id="taskProgress" max="3" value="0">0 / 3</progress><small id="taskMessage" role="status">每完成一件小事，都值得一個讚。</small></div>
+          <!-- 增強與酬賞：XP、成就徽章與當日完成禮物，所有紀錄僅留在本機。 -->
+          <section class="rewards-zone" aria-labelledby="rewardsTitle">
+            <div class="rewards-heading"><h3 id="rewardsTitle">✳ 修復能量與成就</h3><span class="pill">REWARD SYSTEM</span></div>
+            <div class="xp-panel">
+              <div class="xp-statline"><div><small>累積修復能量</small><br><strong><output id="totalXp">0</output> XP</strong></div><span class="xp-feedback" id="xpFeedback" role="status" aria-live="polite"></span></div>
+              <progress class="xp-meter" id="xpMeter" max="30" value="0" aria-label="下一個修復能量里程碑">0 / 30</progress>
+              <small class="xp-hint" id="xpHint">每完成一項今日補丁 +10 XP</small>
+            </div>
+            <h4 class="rewards-subtitle">🏅 修復成就徽章</h4>
+            <div class="badge-grid" id="badgeGrid" aria-label="成就徽章與解鎖進度">
+              <div class="reward-badge" data-badge="first"><span class="badge-icon" aria-hidden="true">🌱</span><strong>修復新手</strong><small>完成第一項任務</small></div>
+              <div class="reward-badge" data-badge="daily"><span class="badge-icon" aria-hidden="true">✨</span><strong>今日修復達人</strong><small>同一天完成三項</small></div>
+              <div class="reward-badge" data-badge="allbugs"><span class="badge-icon" aria-hidden="true">🛠️</span><strong>除錯大師</strong><small>收錄六種生活 BUG</small></div>
+            </div>
+            <div class="gift-panel">
+              <h4>🎁 今日修復禮物</h4>
+              <p id="giftStatus">完成當日 3 項小任務，就能解鎖一張鼓勵卡（目前 0 / 3）。</p>
+              <div class="gift-ticket" id="giftTicket" hidden><span class="tiny-label">LIFE.EXE / DAILY GIFT UNLOCKED ✓</span><strong id="giftQuote"></strong></div>
+              <button type="button" class="btn small primary" id="copyGiftButton" disabled>🔒 完成任務後解鎖禮物</button>
+              <div class="reward-manual" id="giftManual" hidden><label for="giftManualText">瀏覽器未允許自動複製，請手動選取文字：</label><textarea id="giftManualText" rows="4" readonly></textarea></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第六區：專案理念與技術資訊；組員姓名可在交作業前依分工自行補上 -->
+    <section class="section about-section" id="about" aria-labelledby="aboutTitle">
+      <div class="container about-grid">
+        <div class="about-note"><span class="eyebrow">ABOUT THE PROJECT</span><h2 id="aboutTitle">這不是一間<br>真正的修理店。</h2><p>「人生 BUG 修復站」是以電腦錯誤訊息為靈感的互動網頁。我們把生活中常見的小困擾，轉化成能理解、能會心一笑、也能立刻嘗試的小行動。</p><p><strong>網站理念：</strong>沒有人需要每天都完美運作。偶爾停機、重新整理，也是一種前進。</p><span class="pill dark">DEBUG LIFE, NOT YOURSELF.</span></div>
+        <div class="about-details"><h3>專題資訊 / PROJECT NOTES</h3><p>本網站使用 <strong>HTML5、CSS3、原生 JavaScript</strong> 製作。沒有後端資料庫，也沒有使用前端框架，適合課堂練習與單檔繳交。</p>
+          <div class="role-list" aria-label="建議的小組工作分工">
+            <div class="role-item">01　企劃內容<small>主題設定・趣味文案</small></div>
+            <div class="role-item">02　視覺設計<small>UI 版面・色彩元件</small></div>
+            <div class="role-item">03　前端實作<small>HTML・CSS・JavaScript</small></div>
+            <div class="role-item">04　測試整合<small>RWD・互動・無障礙</small></div>
+          </div>
+          <div class="privacy-row"><small>紀錄僅存於本機瀏覽器；本網站提供趣味自我整理建議，不是專業醫療、心理診斷或治療。</small><button type="button" class="btn small" id="clearData">清除本機紀錄 ↺</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 網站頁尾與版權資訊 -->
+  <footer class="site-footer"><div class="container footer-inner"><p><span class="footer-brand">LIFE.EXE ✳</span><br>© 2026 人生 BUG 修復站｜多媒體網頁設計期中分組專題</p><p>每天允許自己重新開機一次。 <a href="#top">↑ 回到頂端</a></p></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
